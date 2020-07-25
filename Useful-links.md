@@ -3,3 +3,4 @@
 * [Core Data with SwiftUI](https://www.raywenderlich.com/9335365-core-data-with-swiftui-tutorial-getting-started)
 * [App Extensions - widget thing](https://developer.apple.com/app-extensions/)
 * [Modify the payload of a remote notification before it's displayed on the user’s iOS device.](https://developer.apple.com/documentation/usernotifications/modifying_content_in_newly_delivered_notifications)
+* [Apple SwiftUI Tutorial](https://developer.apple.com/tutorials/swiftui/creating-and-combining-views)
