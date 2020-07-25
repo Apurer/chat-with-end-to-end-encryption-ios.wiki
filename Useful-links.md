@@ -1,5 +1,5 @@
 * [Setting up CI and TestFlight deployments using GitHub Actions](https://hartl.co/2020/02/09/CI-and-TestFlight-deployment-using-github-actions.html)
 * [Firebase Cloud Messaging (FCM)](https://firebase.google.com/docs/cloud-messaging/concept-options)
 * [Core Data with SwiftUI](https://www.raywenderlich.com/9335365-core-data-with-swiftui-tutorial-getting-started)
-* [App Extensions - wiget thing](https://developer.apple.com/app-extensions/)
+* [App Extensions - widget thing](https://developer.apple.com/app-extensions/)
 * [Modify the payload of a remote notification before it's displayed on the user’s iOS device.](https://developer.apple.com/documentation/usernotifications/modifying_content_in_newly_delivered_notifications)
