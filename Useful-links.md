@@ -5,3 +5,5 @@
 * [Modify the payload of a remote notification before it's displayed on the user’s iOS device.](https://developer.apple.com/documentation/usernotifications/modifying_content_in_newly_delivered_notifications)
 * [Apple SwiftUI Tutorial](https://developer.apple.com/tutorials/swiftui/creating-and-combining-views)
 * [Gemini Protocol](https://gemini.circumlunar.space/docs/specification.html)
+* [Protocol buffers Golang](https://github.com/golang/protobuf)
+* [Protocol buffers Swift](https://github.com/apple/swift-protobuf)
